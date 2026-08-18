@@ -9,14 +9,12 @@ This repository distributes a **baseline `darwin-x64`** build of `omp` that avoi
 Download the latest baseline binary from this repository’s Releases:
 
 ```sh
-curl -fLO https://github.com/<owner>/oh-my-pi-darwin-x64-baseline/releases/latest/download/omp-darwin-x64-baseline
+curl -fLO https://github.com/SomeoneHX/oh-my-pi-darwin-x64-baseline/releases/latest/download/omp-darwin-x64-baseline
 chmod +x omp-darwin-x64-baseline
 sudo mv omp-darwin-x64-baseline /usr/local/bin/omp
 
 omp --version
 ```
-
-> Replace `<owner>` with the GitHub user or organization that owns this repository.
 
 If macOS blocks the binary because it was downloaded from the internet, remove the quarantine attribute:
 
